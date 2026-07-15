@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account Access - Elite Sports Store</title>
+    <!-- Use this exact relative link format right here -->
+    <link rel="stylesheet" href="./auth-style.css">
+</head>
+<body>
+
+    <div class="auth-container">
+        
+        
+        <div class="auth-header">
+            <h1>ELITE SPORTS</h1>
+            <p>Access your professional buyer account profile</p>
+        </div>
+        
+        <!-- Toggle Tabs -->
+        <div class="auth-tabs">
+            <button id="tab-login" class="active-tab" onclick="switchForm('login')">Sign In</button>
+            <button id="tab-register" onclick="switchForm('register')">Create Account</button>
+        </div>
+
+        <!-- FORM A: SIGN IN -->
+        <form id="login-form" class="auth-form" onsubmit="handleLogin(event)">
+            <label>Gmail Address</label>
+            <input type="email" id="login-email" placeholder="example@gmail.com" required>
+            
+            <label>Password</label>
+            <input type="password" id="login-password" placeholder="Enter password" required>
+            
+            <button type="submit" class="submit-btn">Login</button>
+        </form>
+
+        <!-- FORM B: CREATE ACCOUNT -->
+        <form id="register-form" class="auth-form hidden-form" onsubmit="handleRegister(event)">
+            <label>Full Name</label>
+            <input type="text" id="register-name" placeholder="John Doe" required>
+
+            <label>Gmail Address</label>
+            <input type="email" id="register-email" placeholder="username@gmail.com" required>
+
+            <label>Phone Number</label>
+            <input type="tel" id="register-phone" placeholder="e.g. 0799137709" required>
+            
+            <label>Create Password</label>
+            <input type="password" id="register-password" placeholder="Secure password" required>
+            
+            <button type="submit" class="submit-btn">Register Securely</button>
+        </form>
+
+    </div>
+
+    <script src="./auth-script.js"></script>
+</body>
+</html>

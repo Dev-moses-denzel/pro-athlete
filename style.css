@@ -1,0 +1,206 @@
+/* Eye-Friendly Dark Ocean Layout & Eco-Blue Theme Colors */
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: darkblue;
+    color: aliceblue;
+    line-height: 1.6;
+}
+
+/* Header & Navigation */
+header {
+    background-color: midnightblue;
+    padding: 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 2px solid steelblue;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+nav .logo {
+    color: aliceblue;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: aliceblue;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: lightskyblue;
+}
+
+/* Soothing Dark Hero Banner Section */
+.hero-section {
+    background-color: midnightblue;
+    color: aliceblue;
+    padding: 80px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-bottom: 4px solid steelblue;
+}
+
+.hero-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 800px;
+}
+
+.profile-pic {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    border: 4px solid steelblue;
+    object-fit: cover;
+    margin-bottom: 20px;
+    background-color: slateblue; /* Placeholder before loading your image */
+}
+
+.hero-content h1 {
+    font-size: 40px;
+    margin: 0 0 10px 0;
+    color: lightskyblue;
+}
+
+/* Calmed Action Buttons */
+.btn {
+    display: inline-block;
+    background-color: steelblue;
+    color: aliceblue;
+    padding: 12px 24px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.btn:hover {
+    background-color: lightskyblue;
+    color: midnightblue;
+}
+
+.btn-cv {
+    display: inline-block;
+    background-color: steelblue;
+    color: aliceblue;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.btn-cv:hover {
+    background-color: lightskyblue;
+    color: midnightblue;
+}
+
+/* Standard Content Blocks */
+.content-section {
+    padding: 60px 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Softer Dark Section Alternator */
+.darker-bg {
+    background-color: midnightblue;
+    max-width: 100%;
+    padding-left: calc((100% - 800px) / 2);
+    padding-right: calc((100% - 800px) / 2);
+}
+
+.text-center {
+    text-align: center;
+}
+
+/* Project, Experience, and Blog Containers */
+.project-card, .blog-post, .experience-card {
+    background-color: darkblue;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid steelblue;
+    border-left: 5px solid lightskyblue;
+    margin-top: 20px;
+}
+
+.project-card h3, .blog-post h3, .experience-card h3 {
+    color: lightskyblue;
+    margin-top: 0;
+}
+
+.timeline {
+    display: inline-block;
+    background-color: midnightblue;
+    color: lightskyblue;
+    padding: 2px 10px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* Project Inline GitHub Links */
+.github-link {
+    display: inline-block;
+    margin-top: 15px;
+    color: lightskyblue;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.github-link:hover {
+    color: aliceblue;
+    text-decoration: underline;
+}
+
+/* Contact Details Grouping */
+.contact-info p {
+    font-size: 18px;
+}
+
+.contact-info a {
+    color: lightskyblue;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.contact-info a:hover {
+    text-decoration: underline;
+    color: aliceblue;
+}
+
+/* Base Footer */
+footer {
+    background-color: midnightblue;
+    color: aliceblue;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    border-top: 1px solid steelblue;
+}

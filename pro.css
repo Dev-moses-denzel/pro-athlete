@@ -1,0 +1,942 @@
+/* General text adjustments for the store */
+body {
+    font-family: sans-serif;
+    background-color: darkslategray;
+    background-image: linear-gradient(135deg, black, darkslategray, dimgray);
+    background-attachment: fixed; 
+    margin: 0px;
+    padding: 0px;
+    color: white; 
+    text-align: center;
+}
+.store-navbar {
+    background-color: #111111;
+    color: #ffffff;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    font-family: sans-serif;
+  }
+  
+  .nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    gap: 20px;
+  }
+  
+  .brand-logo {
+    font-size: 24px;
+    font-weight: 800;
+    text-transform: uppercase;
+    color: #ff5722; /* Sporty Orange */
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  
+  .nav-menu {
+    display: flex;
+    list-style: none;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .nav-item {
+    position: relative;
+  }
+  
+  .nav-link {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 15px;
+    display: block;
+    font-weight: 600;
+    font-size: 15px;
+    text-transform: uppercase;
+    transition: color 0.2s ease;
+  }
+  
+  .nav-link:hover {
+    color: #ff5722;
+  }
+  
+  /* --- Search Bar Styling --- */
+  .nav-search-container {
+    flex-grow: 1;
+    max-width: 400px;
+    margin: 0 15px;
+  }
+  
+  .search-form {
+    display: flex;
+    width: 100%;
+    background-color: #222222;
+    border: 1px solid #333333;
+    border-radius: 20px;
+    padding: 2px 5px 2px 15px;
+    align-items: center;
+  }
+  
+  .search-input {
+    width: 100%;
+    background: none;
+    border: none;
+    color: #ffffff;
+    font-size: 14px;
+    padding: 8px 0;
+    outline: none;
+  }
+  
+  .search-input::placeholder {
+    color: #888888;
+  }
+  
+  .search-submit-btn {
+    background: none;
+    border: none;
+    color: #ffffff;
+    cursor: pointer;
+    padding: 8px 10px;
+    font-size: 14px;
+  }
+  
+  /* --- Multi-Column Dropdown --- */
+  .mega-menu {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #ffffff;
+    color: #111111;
+    width: 400px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 20px;
+    border-radius: 4px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: all 0.2s ease;
+  }
+  
+  .nav-item:hover .mega-menu {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+  }
+  
+  .mega-column h4 {
+    font-size: 13px;
+    text-transform: uppercase;
+    color: #ff5722;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #f0f0f0;
+    padding-bottom: 5px;
+  }
+  
+  .mega-column ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .mega-column ul li a {
+    color: #444444;
+    text-decoration: none;
+    font-size: 14px;
+    display: block;
+    padding: 5px 0;
+  }
+  
+  .mega-column ul li a:hover {
+    color: #111111;
+    font-weight: bold;
+  }
+  
+  /* Utilities Layout */
+  .nav-utilities {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  
+  .cart-status-box {
+    background: #222222;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+    border: 1px solid #333333;
+    white-space: nowrap;
+  }
+  
+  .cart-count {
+    color: #ff5722;
+  }
+  
+  .mobile-menu-toggle, 
+  .mobile-search-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: #ffffff;
+    font-size: 20px;
+    cursor: pointer;
+  }
+  
+  /* ===================================================
+     RESPONSIVE DESIGN (MOBILE DISPLAY FIXES)
+     =================================================== */
+  @media (max-width: 900px) {
+    .mobile-menu-toggle, 
+    .mobile-search-toggle {
+      display: block;
+    }
+  
+    /* Dropdown mobile menu stack */
+    .nav-menu {
+      position: absolute;
+      top: 100%;
+      left: 0;
+      width: 100%;
+      background-color: #111111;
+      flex-direction: column;
+      align-items: flex-start;
+      display: none;
+      border-top: 1px solid #222222;
+    }
+  
+    .nav-menu.active {
+      display: flex;
+    }
+  
+    .nav-item {
+      width: 100%;
+    }
+  
+    .nav-link {
+      padding: 15px 20px;
+      border-bottom: 1px solid #1a1a1a;
+    }
+
+    communication-dropdown {
+        width: 240px !important;
+        grid-template-columns: 1fr !important;
+        padding: 15px !important;
+      }
+      
+      .unique-contact-row ul li a {
+        padding: 8px 0;
+        font-weight: 500;
+      }
+      
+  
+    /* Hidden mobile search overlay bar */
+    .nav-search-container {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      width: 100%;
+      max-width: none;
+      margin: 0;
+      background-color: #111111;
+      padding: 10px 20px;
+      border-top: 1px solid #222222;
+    }
+  
+    .nav-search-container.active {
+      display: block;
+    }
+  
+    /* Flatten dropdowns cleanly on mobile screens */
+    .mega-menu {
+      position: static;
+      transform: none;
+      width: 100%;
+      box-shadow: none;
+      background-color: #1a1a1a;
+      color: #ffffff;
+      grid-template-columns: 1fr;
+      padding: 10px 30px;
+      display: none;
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+    }
+  
+    .nav-item.open-submenu .mega-menu {
+      display: grid;
+    }
+  
+    .mega-column h4 {
+      border-bottom: 1px solid #2a2a2a;
+    }
+  
+    .mega-column ul li a {
+      color: #cccccc;
+    }
+  }
+  
+
+/* Hero Welcome Section text */
+#r {
+    padding: 60px 20px;
+}
+
+#r h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+#r p {
+    color: lightgray;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.5;
+}
+
+/* The View Shoes Button styling */
+.view-btn {
+    background-color: crimson; 
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 20px;
+    border-radius: 4px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.view-btn:hover {
+    background-color: darkred;
+}
+
+.products-container {
+    max-width: 1100px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+.product-title {
+    color: black;
+    font-size: 24px;
+    border-left: none;
+    padding-left: 0;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+/* Jumia-like full-width clean category header (only affects your h1.product-title lines) */
+.product-title{
+  display:block;
+  width:100%;
+  box-sizing:border-box;
+  background:#fff;
+  color:#111;
+  padding:14px 20px;
+  margin:18px 0 14px 0;
+  font-weight:900;
+  border-bottom:1px solid rgba(0,0,0,0.06);
+  box-shadow:0 6px 18px rgba(0,0,0,0.06);
+  position:relative;
+}
+
+.product-title::before{
+  content:"";
+  position:absolute;
+  left:20px;
+  top:50%;
+  transform:translateY(-50%);
+  width:6px;
+  height:28px;
+  background:#ff4500;
+  border-radius:6px;
+}
+
+.product-title{
+  padding-left:34px;
+  letter-spacing:-0.2px;
+}
+
+.product-title:hover{
+  color:#0b57d0;
+  transform:scale(1.01);
+}
+
+.product-title:hover {
+    color: blue;
+    padding-left: 20px;
+}
+
+.product-card {
+    display: inline-block;
+    width: 300px;
+    margin: 15px;
+    background-color: white; 
+    border-style: solid;
+    border-width: 1px;
+    border-color: gray;
+    border-radius: 8px;
+    text-align: left;
+    vertical-align: top;
+    color: black; 
+}
+
+.product-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+}
+
+.product-info {
+    padding: 15px;
+}
+
+.product-info h4 {
+    margin-top: 0px;
+    margin-bottom: 5px;
+    font-size: 16px;
+}
+
+.product-tag {
+    font-size: 12px;
+    color: gray;
+}
+
+.product-price {
+    font-size: 16px;
+    font-weight: bold;
+    color: crimson;
+    margin-top: 10px;
+    margin-bottom: 15px;
+}
+
+.add-to-cart-btn {
+    width: 100%;
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 10px;
+    font-size: 13px;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.add-to-cart-btn:hover {
+    background-color: dimgray;
+}
+.product-clothes {
+    display: inline-block;
+    width: 300px;
+    margin: 15px;
+    background-color: white; 
+    border-style: solid;
+    border-width: 1px;
+    border-color: gray;
+    border-radius: 8px;
+    text-align: left;
+    vertical-align: top;
+    color: black
+}
+.product-clothes img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+}
+.product-balls {
+    display: inline-block;
+    width: 300px;
+    margin: 15px;
+    background-color: white; 
+    border-style: solid;
+    border-width: 1px;
+    border-color: gray;
+    border-radius: 8px;
+    text-align: left;
+    vertical-align: top;
+    color: black
+}
+.product-balls img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+}
+
+  .main-footer {
+    background-color: #ffffff;
+    color: #333333;
+    padding: 40px 20px 20px 20px;
+    border-top: 5px solid #00aa50;
+    box-sizing: border-box;
+}
+
+.footer-newsletter {
+  background-color: #00aa50;
+  color: white;
+  padding: 30px;
+  border-radius: 8px;
+  margin-bottom: 40px;
+  text-align: left;
+  box-sizing: border-box;
+}
+
+.signup-box {
+  display: flex;
+  max-width: 500px;
+  background: white;
+  border-radius: 25px;
+  padding: 5px;
+  box-sizing: border-box;
+}
+
+.signup-box input {
+  flex: 1;
+  border: none;
+  padding: 12px 20px;
+  outline: none;
+  border-radius: 25px;
+  font-size: 1rem;
+}
+
+.signup-box button {
+  background-color: #00aa50;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 1rem;
+  transition: background 0.2s ease;
+}
+
+.signup-box button:hover {
+  background-color: #008840;
+}
+
+.footer-links-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.footer-column h3 {
+  color: #00aa50;
+  font-size: 1.2rem;
+  margin-top: 0;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #eeeeee;
+  padding-bottom: 8px;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-column ul li {
+  margin-bottom: 12px;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.footer-column ul li a {
+  color: #555555;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer-column ul li a:hover {
+  color: #00aa50;
+}
+
+.about-text {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #555555;
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+.contact-phone {
+  font-size: 1rem;
+  font-weight: bold;
+  color: #333333;
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 12px;
+  margin-top: 15px;
+}
+
+.social-btn {
+  background-color: #00aa50;
+  color: white;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-size: 0.9rem;
+  font-weight: bold;
+  text-align: center;
+  transition: background 0.2s ease;
+}
+
+.social-btn:hover {
+  background-color: #008840;
+}
+
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid #dddddd;
+  padding-top: 25px;
+  margin-top: 20px;
+  font-size: 0.85rem;
+  color: #777777;
+}
+
+.whatsapp-floating-button {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  background-color: #00aa50;
+  color: white;
+  padding: 14px 24px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1rem;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.25);
+  z-index: 9999;
+  transition: transform 0.2s ease;
+}
+
+.whatsapp-floating-button:hover {
+  transform: scale(1.05);
+}
+
+/* ======================================================== */
+/* HEADER ADVERTISING MARQUEE BAR STYLE                    */
+/* ======================================================== */
+/* NOTE: keep these layout fixes scoped so they don’t break your product cards */
+.shoe-catalog-container,
+#shoe-catalog {
+  display: block !important;
+  clear: both !important;
+  width: 100% !important;
+  text-align: left !important;
+  margin: 40px auto 0 auto !important;
+}
+
+.product-grid {
+  display: flex !important;
+  justify-content: flex-start !important;
+  gap: 30px !important;
+  width: 100% !important;
+}
+
+.header-advertiser-bar {
+
+  max-width: 100%;
+  background-color: rgba(30, 40, 45, 0.85);
+  border-bottom: 2px solid green;
+  padding: 15px 20px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.3);
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+/* Left Status Tag */
+.header-track-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: white;
+  font-size: 0.9rem;
+  font-family: Arial, sans-serif;
+  white-space: nowrap;
+  border-right: 2px solid rgba(255, 255, 255, 0.15);
+  padding-right: 15px;
+}
+
+/* Blinking active dot marker */
+.header-live-dot {
+  width: 10px;
+  height: 10px;
+  background-color: green;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+/* Horizontal window window constraint */
+.header-scrolling-viewport {
+  overflow: hidden;
+  width: 100%;
+}
+
+/* Moving belt track */
+.header-scrolling-track {
+  display: flex;
+  gap: 40px;
+  width: max-content;
+  align-items: center;
+  animation: headerInfiniteScroll 25s linear infinite;
+}
+
+/* Auto-captured catalog images frame styling */
+.header-scrolling-track img {
+  height: 60px;
+  width: 60px;
+  object-fit: contain;
+  background-color: white;
+  padding: 5px;
+  border-radius: 6px;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+/* Continuous infinite slider timeline movement loop */
+@keyframes headerInfiniteScroll {
+  0% {
+      transform: translateX(0);
+  }
+  100% {
+      transform: translateX(-50%);
+  }
+}
+
+
+/* ================================================================= */
+/* 1. DYNAMIC HEADER & CONTACT DROPDOWN MENU STYLES                  */
+/* ================================================================= --> */
+
+/* Creates a clean hover area for your contact dropdown link */
+.nav-item-container {
+  position: relative;
+  display: inline-block;
+}
+
+/* Keeps the dropdown hidden until a customer moves their mouse over it */
+.nav-item-container:hover .custom-dropdown {
+  display: block !important;
+}
+
+/* Smooth background shift when hovering over social profile handles */
+.dropdown-link {
+  display: block;
+  padding: 10px 15px;
+  color: black;
+  text-decoration: none;
+  font-size: 14px;
+  background: white;
+  transition: background 0.2s ease;
+}
+
+.dropdown-link:hover {
+  background-color: whitesmoke !important;
+}
+
+
+/* ================================================================= */
+/* 2. SLIDE-OUT SHOPPING BAG DRAWER STYLES                           */
+/* ================================================================= --> */
+
+/* The dark shading behind the cart drawer when it slides out */
+#cartOverlay {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: black;
+  opacity: 0.6;
+  z-index: 9999;
+}
+
+/* The actual cart sidebar frame. Note the right layout shift calculation */
+#cartDrawer {
+  position: fixed;
+  top: 0;
+  right: -400px; /* Hidden offscreen by default */
+  width: 360px;
+  height: 100%;
+  background: white;
+  box-shadow: -5px 0 15px rgba(0,0,0,0.3);
+  transition: right 0.3s ease; /* Gives the smooth sliding effect */
+  display: flex;
+  flex-direction: column;
+  z-index: 10000;
+  font-family: sans-serif;
+}
+
+/* Base product rows generated dynamically inside your shopping cart drawer */
+.cart-item-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid lightgray;
+}
+
+
+/* ================================================================= */
+/* 3. PROCEED TO CHECKOUT & PAYMENT MODAL STYLES                     */
+/* ================================================================= --> */
+
+/* Requested active blue background styling component button rule */
+#checkoutBtn {
+  width: 100%;
+  background: blue !important;
+  color: white !important;
+  border: none;
+  padding: 14px;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+#checkoutBtn:hover {
+  background: darkblue !important; /* Slightly darker shift on user click states */
+}
+
+/* Main payment selector modal presentation wrapper window framework */
+#paymentModal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.7);
+  z-index: 10001;
+  justify-content: center;
+  align-items: center;
+  font-family: sans-serif;
+}
+
+/* Inner contents frame for the payment panel popup wrapper boxes */
+.modal-content-card {
+  background: white;
+  width: 90%;
+  max-width: 440px;
+  padding: 25px;
+  border-radius: 12px;
+  position: relative;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+}
+
+/* Styling for the green validation completion button */
+#submitPaymentBtn {
+  width: 100%;
+  background: green !important;
+  color: white !important;
+  border: none;
+  padding: 14px;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+#submitPaymentBtn:hover {
+  background: darkgreen !important;
+}
+
+/* ======================================================== */
+/* MOBILE RESPONSIVE FIXES (do not break desktop layout) */
+/* ======================================================== */
+@media (max-width: 600px) {
+  body {
+    padding: 0;
+    margin: 0;
+    overflow-x: hidden;
+  }
+
+  .products-container {
+    padding: 10px;
+    gap: 12px;
+  }
+
+  .product-card,
+  .product-clothes,
+  .product-balls {
+    width: 100%;
+    max-width: 420px;
+    margin: 10px auto;
+  }
+
+  .product-card img,
+  .product-clothes img,
+  .product-balls img {
+    height: 160px;
+  }
+
+  .product-info {
+    padding: 12px;
+  }
+
+  #r {
+    padding: 40px 14px;
+  }
+
+  #r h2 {
+    font-size: 22px;
+  }
+
+  .header-advertiser-bar {
+    padding: 10px 12px;
+  }
+
+  .header-scrolling-track img {
+    height: 45px;
+    width: 45px;
+  }
+
+  .header-track-title {
+    font-size: 0.8rem;
+    padding-right: 10px;
+  }
+
+  .footer-links-container {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 0 10px;
+  }
+
+  .whatsapp-floating-button {
+    right: 12px;
+    bottom: 12px;
+    padding: 12px 18px;
+    font-size: 0.95rem;
+  }
+}
+

@@ -1,0 +1,1268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>proathlete</title>
+    <!-- Linked  to  pro.css file -->
+    <link rel="stylesheet" href="pro.css">
+</head>
+<body>
+
+    <!-- ================================================================= -->
+<!-- MAIN NAVIGATION HEADER: PRO ATHLETE STORE                         -->
+<!-- ================================================================= -->
+<header style="background: black; padding: 15px 20px; font-family: sans-serif; box-sizing: border-box; width: 100%;">
+  <div style="max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 15px;">
+
+      <a href="#" style="color: #FF4500; font-size: 24px; font-weight: 900; text-decoration: none; letter-spacing: 1.5px; text-transform: uppercase;">
+          PRO ATHLETE STORE
+      </a>
+
+      <!-- Category Menu Navigation Links -->
+      <nav style="display: flex; gap: 22px; align-items: center; position: relative;">
+          <a href="#d" style="color: white; font-weight: 800; text-decoration: none; font-size: 14px; text-transform: uppercase; padding: 6px 0; border-bottom: 2px solid transparent; transition: color .2s ease, border-color .2s ease;" onmouseover="this.style.color='#39ff14';this.style.borderColor='#39ff14'" onmouseout="this.style.color='white';this.style.borderColor='transparent'">Basketball</a>
+          <a href="#b" style="color: white; font-weight: 800; text-decoration: none; font-size: 14px; text-transform: uppercase; padding: 6px 0; border-bottom: 2px solid transparent; transition: color .2s ease, border-color .2s ease;" onmouseover="this.style.color='#39ff14';this.style.borderColor='#39ff14'" onmouseout="this.style.color='white';this.style.borderColor='transparent'">Soccer & Kits</a>
+          <a href="#catalog-section" style="color: white; font-weight: 800; text-decoration: none; font-size: 14px; text-transform: uppercase; padding: 6px 0; border-bottom: 2px solid transparent; transition: color .2s ease, border-color .2s ease;" onmouseover="this.style.color='#39ff14';this.style.borderColor='#39ff14'" onmouseout="this.style.color='white';this.style.borderColor='transparent'">Shoes</a>
+
+          <!-- CONTACT INTERACTIVE LINK WITH INTEGRATED DROPDOWN MENU -->
+          <div style="position: relative; display: inline-block;" onmouseenter="document.getElementById('contactDropdown').style.display='block'" onmouseleave="document.getElementById('contactDropdown').style.display='none'">
+              <a href="#contactDropdown" style="color: #FF4500; font-weight: 900; text-decoration: none; font-size: 14px; text-transform: uppercase; padding: 6px 0; border-bottom: 2px solid transparent; transition: color .2s ease, border-color .2s ease;" onmouseover="this.style.color='#39ff14';this.style.borderColor='#39ff14'" onmouseout="this.style.color='#FF4500';this.style.borderColor='transparent'">
+                  Contact & Social 👇
+              </a>
+
+              <!-- DROPDOWN PANEL CONTAINING HIGHLIGHTED CONTACT CHANNELS -->
+              <div id="contactDropdown" style="display: none; position: absolute; top: 100%; left: 0; background: white; border: 1px solid lightgray; border-radius: 8px; width: 240px; box-shadow: 0 4px 12px rgba(0,0,0,0.15); z-index: 50000; padding: 10px 0;">
+                  <div style="padding: 10px 15px; font-weight: 900; color:#111; border-bottom:1px solid #eee; letter-spacing:.2px;">
+                    Contact
+                  </div>
+
+                  <!-- !!! FUTURE CONFIGURATION CHANNELS AREA !!! -->
+                  <!-- 1. INSTAGRAM PROFILE CHANNEL LINK -->
+                  <a href="https://instagram.com/" target="_blank" style="display: block; padding: 10px 15px; color: black; text-decoration: none; font-size: 14px; background: white;" onmouseover="this.style.background='whitesmoke'" onmouseout="this.style.background='white'">
+                      📸 Instagram: <strong style="color: blue;">@musa.och</strong>
+                  </a>
+
+                  <!-- 2. FACEBOOK PROFILE CHANNEL LINK -->
+                  <a href="https://facebook.com/" target="_blank" style="display: block; padding: 10px 15px; color: black; text-decoration: none; font-size: 14px; background: white;" onmouseover="this.style.background='whitesmoke'" onmouseout="this.style.background='white'">
+                      👤 Facebook: <strong style="color: blue;">@yourhandle</strong>
+                  </a>
+
+                  <!-- 3. DIRECT WHATSAPP CHAT LINK -->
+                  <a href="https://wa.me/0799137709" target="_blank" style="display: block; padding: 10px 15px; color: black; text-decoration: none; font-size: 14px; background: white;" onmouseover="this.style.background='whitesmoke'" onmouseout="this.style.background='white'">
+                      💬 WhatsApp: <strong style="color: green;">0799137709</strong>
+                  </a>
+
+              </div>
+          </div>
+      </nav>
+
+      <!-- LINK COMPLETED INDEPENDENT FILE SYSTEM SAFELY -->
+<script src="pro-athlete-cart.js"></script>
+
+      <!-- Utility Group: Search and Dynamic Cart Trigger Container -->
+      <div style="display: flex; align-items: center; gap: 15px;">
+          <div style="position: relative;">
+              <input id="proSearchInput" type="text" placeholder="Search gear, balls, kits..." style="background: #0f0f0f; color: white; border: 1px solid rgba(255,255,255,0.25); padding: 10px 14px; border-radius: 12px; font-size: 14px; width: 220px; outline: none; transition: border-color .2s ease, box-shadow .2s ease;" onfocus="this.style.borderColor='#FF4500';this.style.boxShadow='0 0 0 3px rgba(255,69,0,0.15)'" onblur="this.style.borderColor='rgba(255,255,255,0.25)';this.style.boxShadow='none'">
+          </div>
+
+          <!-- Isolated Dynamic Shopping Bag Interactive Button Trigger -->
+          <button onclick="openCart()" style="background: #ffffff; color: #0b0b0b; border: none; padding: 9px 14px; border-radius: 12px; font-weight: 900; cursor: pointer; display: flex; align-items: center; gap: 10px; font-size: 14px; box-shadow: 0 10px 22px rgba(255,255,255,0.08); transition: transform .15s ease, box-shadow .15s ease;" onmouseover="this.style.transform='translateY(-1px)'" onmouseout="this.style.transform='translateY(0)'">
+              <span style="font-size:16px;">🛒</span>
+              <span>Bag</span>
+              <span id="headerCartCount" style="background: #ff2d2d; color: white; padding: 3px 8px; border-radius: 999px; font-size: 12px; font-weight: 900; line-height: 1;">0</span>
+          </button>
+      </div>
+
+  </div>
+
+  <!-- Update your navigation Bag element to include this click trigger -->
+  <button class="cart-toggle-btn" id="cartButton" onclick="openCart()" style="background-color: transparent; border: none; color: white; cursor: pointer; font-weight: 900; display:none;">
+      Bag: <span id="cartCountLabel">0</span>
+  </button>
+
+  <button class="mobile-search-toggle" id="mobileSearchToggle" aria-label="Toggle Search" style="display:none;">🔍</button>
+  <button class="mobile-menu-toggle" id="menuToggleBtn" aria-label="Toggle Menu" style="display:none;">☰</button>
+
+</header>
+
+    <div id="r">
+        <!-- ================================================================= -->
+        <!-- LIVE REVIEW SECTION (isolated)                                   -->
+        <!-- ================================================================= -->
+        <div class="mv-review-wrap" id="mvReviewSection" data-widget="reviews">
+          <!-- Login state is handled by isolated JS inside this file -->
+          <div class="mv-review-box mv-review-box--empty" aria-live="polite" data-role="login-block">
+
+            <div class="mv-review-empty-card">
+              <div class="mv-review-empty-icon" aria-hidden="true">📝</div>
+              <h4 class="mv-review-h4">Please sign in to leave a review</h4>
+              <p class="mv-review-p">Reviews help others choose the right gear. Sign in to like, reply, and report reviews.</p>
+              <a class="mv-review-cta" href="./auth.html">Sign In / Register</a>
+            </div>
+          </div>
+
+          <div class="mv-review-box mv-review-box--list" role="region" aria-label="Live reviews" style="display:none;">
+            <div class="mv-review-header">
+              <h3 class="mv-review-h3">Live Reviews</h3>
+              <p class="mv-review-p mv-review-muted">Read, like, reply, and report.</p>
+            </div>
+
+            <ul class="mv-review-list">
+              <li class="mv-review-item">
+                <div class="mv-review-main">
+                  <div class="mv-review-avatar" aria-hidden="true">U</div>
+                  <div class="mv-review-content">
+                    <div class="mv-review-meta">
+                      <h4 class="mv-review-h4 mv-review-name">Musa Denzel</h4>
+                      <span class="mv-review-time">just now</span>
+                    </div>
+                    <p class="mv-review-text">Great quality! The fit is perfect and it feels durable for daily training.</p>
+                    <div class="mv-review-actions" role="group" aria-label="Review actions">
+                      <button type="button" class="mv-review-btn mv-review-btn--like">👍 Like</button>
+                      <button type="button" class="mv-review-btn mv-review-btn--dislike">👎 Dislike</button>
+                      <button type="button" class="mv-review-btn mv-review-btn--reply">💬 Reply</button>
+                      <button type="button" class="mv-review-btn mv-review-btn--report">⚑ Report</button>
+                    </div>
+                  </div>
+                </div>
+
+                <ul class="mv-review-replies">
+                  <li class="mv-review-reply">
+                    <div class="mv-review-main mv-review-main--reply">
+                      <div class="mv-review-avatar mv-review-avatar--small" aria-hidden="true">R</div>
+                      <div class="mv-review-content">
+                        <div class="mv-review-meta">
+                          <h4 class="mv-review-h4 mv-review-name">Admin Reply</h4>
+                          <span class="mv-review-time">2 mins ago</span>
+                        </div>
+                        <p class="mv-review-text">Thanks for your feedback! We’re glad you’re enjoying the product.</p>
+                        <div class="mv-review-actions" role="group" aria-label="Reply actions">
+                          <button type="button" class="mv-review-btn mv-review-btn--like">👍 Like</button>
+                          <button type="button" class="mv-review-btn mv-review-btn--reply">💬 Reply</button>
+                          <button type="button" class="mv-review-btn mv-review-btn--report">⚑ Report</button>
+                        </div>
+                      </div>
+                    </div>
+                  </li>
+                </ul>
+              </li>
+            </ul>
+
+            <div class="mv-review-footer-note">
+              <span class="mv-review-dot" aria-hidden="true"></span>
+              Be respectful. Report inappropriate content.
+            </div>
+          </div>
+        </div>
+
+        <button type="button" class="mv-review-floating-trigger" id="mvReviewFloatingTrigger" aria-label="Open reviews">
+          <span class="mv-review-floating-icon" aria-hidden="true">📝</span>
+          <span style="font-weight:900; font-size:14px;">Reviews</span>
+        </button>
+
+        <div class="mv-review-floating-panel" id="mvReviewFloatingPanel" role="dialog" aria-modal="true" aria-hidden="true">
+          <div class="mv-review-floating-top">
+            <h4 class="mv-review-floating-title">Live Reviews</h4>
+            <button type="button" class="mv-review-floating-close" id="mvReviewFloatingClose" aria-label="Close reviews">✕</button>
+          </div>
+
+          <!-- Body will be filled by JS from your existing MV review blocks -->
+          <div class="mv-review-floating-body" id="mvReviewFloatingBody"></div>
+
+          <div class="mv-review-floating-body mv-review-panel-note" style="padding:0 12px 12px 12px; height:auto; border-top:1px solid rgba(0,0,0,0.06);">
+            <span class="mv-review-panel-note">Reviews appear automatically after sign-in.</span>
+          </div>
+        </div>
+
+
+        <style>
+          /* Corner widget mode (isolated) */
+          .mv-review-submit-hidden{display:none;}
+
+
+          /* Small helper inside the floating panel */
+          .mv-review-panel-note{font-size:13px;color:rgba(11,18,32,0.7);margin:8px 0 0 0;line-height:1.45;}
+          .mv-review-inline-link{color:#0b57d0;font-weight:800;text-decoration:none;}
+
+          /* Inputs (if later used for review form) */
+          .store-widget-rev-input{width:100%;padding:10px 12px;border-radius:12px;border:1px solid rgba(0,0,0,0.10);background:#fff;box-sizing:border-box;}
+
+          .mv-review-floating-trigger{
+            position:fixed;
+            right:18px;
+            bottom:88px;
+            z-index:999999;
+            display:flex;
+            align-items:center;
+            gap:10px;
+            padding:12px 14px;
+            border-radius:999px;
+            border:1px solid rgba(255,255,255,0.18);
+            background:rgba(11,87,208,0.95);
+            color:#fff;
+            box-shadow:0 18px 40px rgba(0,0,0,0.18);
+            cursor:pointer;
+            user-select:none;
+            font-family:Arial,Helvetica,sans-serif;
+            transition:transform .15s ease, box-shadow .15s ease;
+          }
+          .mv-review-floating-trigger:hover{transform:translateY(-2px);box-shadow:0 24px 55px rgba(0,0,0,0.25);} 
+          .mv-review-floating-icon{width:28px;height:28px;border-radius:10px;display:grid;place-items:center;background:rgba(255,255,255,0.16);}
+          .mv-review-floating-panel{
+            position:fixed;
+            right:18px;
+            bottom:18px;
+            width:min(360px, calc(100vw - 36px));
+            height:min(520px, calc(100vh - 110px));
+            background:rgba(255,255,255,0.98);
+            border:1px solid rgba(0,0,0,0.06);
+            border-radius:16px;
+            box-shadow:0 22px 60px rgba(0,0,0,0.18);
+            z-index:999998;
+            display:none;
+            overflow:hidden;
+            font-family:Arial,Helvetica,sans-serif;
+            transform:translateY(8px);
+            transition:opacity .18s ease, transform .18s ease;
+          }
+          .mv-review-floating-panel--open{display:block; opacity:1; transform:translateY(0);} 
+          .mv-review-floating-top{
+            display:flex;
+            align-items:center;
+            justify-content:space-between;
+            padding:12px 14px;
+            border-bottom:1px solid rgba(0,0,0,0.06);
+            background:linear-gradient(135deg, rgba(11,87,208,0.10), rgba(11,87,208,0));
+          }
+          .mv-review-floating-title{margin:0; font-size:14px; font-weight:900; color:#0b1220;}
+          .mv-review-floating-close{background:transparent; border:0; font-size:18px; cursor:pointer; color:#111; padding:4px 8px;}
+          .mv-review-floating-body{padding:10px 10px 14px 10px; height:calc(100% - 52px); overflow:auto;}
+
+          /* Hide original big layout when floating widget is enabled */
+          #mvReviewSection{display:none;}
+
+          /* Keep the component styles below, reused inside the floating panel */
+          .mv-review-wrap{width:min(980px,100%);margin:0 auto;padding:0 0;box-sizing:border-box;font-family:Arial,Helvetica,sans-serif;}
+
+          .mv-review-box{background:rgba(255,255,255,0.92);border:1px solid rgba(0,0,0,0.06);border-radius:16px;box-shadow:0 10px 28px rgba(0,0,0,0.06);overflow:hidden;}
+          .mv-review-box--empty{padding:18px;display:block;}
+          .mv-review-box--list{margin-top:14px;padding:16px 14px 14px 14px;}
+          .mv-review-empty-card{background:linear-gradient(135deg, rgba(0,140,255,0.14), rgba(0,0,0,0) 58%);border:1px solid rgba(0,140,255,0.18);border-radius:14px;padding:18px;}
+          .mv-review-empty-icon{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:rgba(0,140,255,0.12);color:#0070ff;font-size:20px;margin-bottom:10px;}
+          .mv-review-h3{margin:0;font-size:clamp(16px,2.2vw,20px);letter-spacing:0.2px;color:#0b1220;}
+          .mv-review-h4{margin:0 0 6px 0;font-size:clamp(14px,2vw,18px);line-height:1.2;color:#0b1220;}
+          .mv-review-p{margin:0;color:rgba(11,18,32,0.75);font-size:clamp(13px,1.8vw,15px);line-height:1.45;}
+          .mv-review-muted{margin-top:6px;color:rgba(11,18,32,0.65);}
+          .mv-review-cta{display:inline-flex;align-items:center;justify-content:center;margin-top:12px;padding:10px 14px;border-radius:12px;text-decoration:none;background:#0b57d0;color:#fff;font-weight:700;font-size:14px;width:fit-content;max-width:100%;}
+          .mv-review-header{padding:2px 4px 14px 4px;border-bottom:1px solid rgba(0,0,0,0.06);margin-bottom:12px;}
+          .mv-review-list{margin:0;padding:0;list-style:none;}
+          .mv-review-item{padding:12px 10px;border-radius:14px;background:rgba(0,0,0,0.02);border:1px solid rgba(0,0,0,0.04);margin-bottom:12px;}
+          .mv-review-main{display:flex;gap:12px;align-items:flex-start;}
+          .mv-review-main--reply{padding-left:0;}
+          .mv-review-avatar{width:42px;height:42px;border-radius:14px;background:rgba(0,140,255,0.12);border:1px solid rgba(0,140,255,0.20);color:#0b57d0;display:grid;place-items:center;font-weight:800;flex:0 0 auto;font-size:16px;}
+          .mv-review-avatar--small{width:34px;height:34px;border-radius:12px;font-size:14px;}
+          .mv-review-content{flex:1 1 auto;min-width:0;}
+          .mv-review-meta{display:flex;gap:10px;align-items:baseline;justify-content:space-between;flex-wrap:wrap;}
+          .mv-review-time{font-size:12px;color:rgba(11,18,32,0.55);white-space:nowrap;}
+          .mv-review-text{margin:8px 0 10px 0;font-size:clamp(13px,2vw,15px);line-height:1.5;color:rgba(11,18,32,0.88);overflow-wrap:anywhere;}
+          .mv-review-actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center;}
+          .mv-review-btn{border:1px solid rgba(0,0,0,0.10);background:rgba(255,255,255,0.9);padding:8px 10px;border-radius:12px;font-size:13px;font-weight:700;color:rgba(11,18,32,0.78);cursor:pointer;transition:transform .12s ease, box-shadow .12s ease, border-color .12s ease, color .12s ease;user-select:none;}
+          .mv-review-btn:hover{transform:translateY(-1px);box-shadow:0 10px 18px rgba(0,0,0,0.06);border-color:rgba(0,140,255,0.35);color:#0b57d0;}
+          .mv-review-btn--like{border-color:rgba(57,166,255,0.35);color:#0b57d0;background:rgba(57,166,255,0.09);}
+          .mv-review-btn--dislike{border-color:rgba(255,70,70,0.35);color:#e53935;background:rgba(229,57,53,0.08);}
+          .mv-review-btn--reply{border-color:rgba(0,140,255,0.25);background:rgba(0,140,255,0.07);}
+          .mv-review-btn--report{border-color:rgba(255,170,0,0.35);color:#b26a00;background:rgba(255,170,0,0.10);}
+          .mv-review-replies{margin:10px 0 0 0;padding:0 0 0 36px;list-style:none;border-left:1px dashed rgba(0,0,0,0.12);}
+          .mv-review-reply{padding:10px 0 0 0;}
+          .mv-review-footer-note{margin-top:12px;padding:10px 10px;border-radius:12px;background:rgba(0,140,255,0.06);border:1px solid rgba(0,140,255,0.14);display:flex;gap:10px;align-items:center;color:rgba(11,18,32,0.7);font-size:13px;}
+          .mv-review-dot{width:10px;height:10px;border-radius:999px;background:#0b57d0;box-shadow:0 0 0 4px rgba(11,87,208,0.18);flex:0 0 auto;}
+          @media (max-width:560px){.mv-review-wrap{padding:0 8px;}.mv-review-main{gap:10px;}.mv-review-replies{padding-left:28px;}.mv-review-btn{width:auto;flex:0 0 auto;}}
+        </style>
+
+        <h2>Elevate Your Game</h2>
+        <p>Welcome to the ultimate destination for elite performance gear.</p>
+        <a href="#catalog-section"class="View Available Shoes" id="view-btn">View Available Shoes</a>
+    </div>
+
+    <!-- PASTE THIS RIGHT AFTER YOUR </nav> TAG -->
+<div class="header-advertiser-bar" style="display:flex; align-items:center; gap:20px; flex-wrap:nowrap;">
+  <div class="header-track-title" style="flex:0 0 auto; white-space:nowrap;">
+      <span class="header-live-dot"></span>
+      <strong>TRENDING GEAR NOW:</strong>
+  </div>
+
+  <!-- IMPORTANT: keep thumbnails on same line next to the label -->
+  <div class="header-scrolling-viewport" style="flex:1; overflow-x:auto; overflow-y:hidden; min-width:0;">
+      <div class="header-scrolling-track" id="headerAutoAdvertiserTrack" style="display:flex; flex-wrap:nowrap; white-space:nowrap; gap:40px;"></div>
+  </div>
+</div>
+
+
+
+    <!-- Main catalog container using single, plain classes -->
+
+    <div class="products-container" id="catalog-section" style="margin-top: 20px;">
+        <h1 class="product-title">Shoe Catalog</h1>
+        <hr style="border: 1px solid #ccc; margin-bottom: 20px;">
+        
+        <!-- Product 1 -->
+        <div class="product-card ad-prodcard-container" data-ad-prodcard-hover="true">
+            <img src="Adidas F50 Elite.jpeg" alt="Adidas F50 Elite">
+            <div class="product-info">
+                <h4>Adidas F50 Elite</h4>
+                <span class="product-tag">Laceless SG Pack</span>
+                <p class="product-price">KSh 4,500</p>
+                <button type="button" class="add-to-cart-btn" data-id="101" data-name="Adidas F50 Elite" data-price="4500">Add to Cart</button>
+
+
+            </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-card ad-prodcard-container" data-ad-prodcard-hover="true">
+            <img src="Nike mercurial.jpg" alt="Nike Mercurial">
+            <div class="product-info">
+                <h4>Nike Mercurial</h4>
+                <span class="product-tag">Firm Ground</span>
+                <p class="product-price">KSh 5,200</p>
+                <button type="button" class="add-to-cart-btn" data-id="102" data-name="Nike Mercurial" data-price="5200">Add to Cart</button>
+            </div>
+        </div>
+       <!-- Product 3 -->
+        <div class="product-card ad-prodcard-container" data-ad-prodcard-hover="true">
+            <img src="Galuin mens blue ankle sneakers.webp" alt="GALUIN Men's Blue Ankle Sneakers">
+            <div class="product-info">
+            <h4>GALUIN Men's Blue Ankle Sneakers EU 40-46-Lightweight,Breathable,Non-slip Sports Shoes</h4>
+            <p class="product-price">KSH 1,876</p>
+            <button type="button" class="add-to-cart-btn" data-id="103" data-name="GALUIN Men's Blue Ankle Sneakers EU 40-46-Lightweight,Breathable,Non-slip Sports Shoes" data-price="1876">Add to Cart</button>
+            </div>
+        </div>
+        <!-- Product 4 -->
+        <div class="product-card ad-prodcard-container" data-ad-prodcard-hover="true">
+            <img src="Nike Lebron 21.jpeg" alt="">
+            <div class="product-info">
+             <h4>Nike LeBron 21</h4>
+             <p class="product-price">KSH 5,800</p>
+             <button type="button" class="add-to-cart-btn" data-id="104" data-name="Nike LeBron" data-price="5800">Add to Cart</button>
+            </div>
+        </div>
+        <div class="product-card ad-prodcard-container" data-ad-prodcard-hover="true">
+            <img src="Air Jordan 38.webp" alt="">
+            <div class="product-info">
+            <h4>Air Jordan 38 </h4>
+            <p class="product-price">KSH 6,000</p>
+            <button type="button" class="add-to-cart-btn" data-id="105" data-name="Air Jordan 38" data-price="6000">Add to Cart</button>
+            </div>
+        </div> 
+        <section id="b" style="margin: 20px;">
+            <h1 class="product-title">Jerseys and Tracksuit Catalog</h1>
+            <hr style="border: 1px solid #ccc; margin-bottom: 20px;">
+
+        <div class="product-clothes ad-prodcard-container" data-ad-prodcard-hover="true">
+            <img src="hockey kit.jpeg" alt="">
+            <div class="product-info">
+            <h4>Alfa hockey goalkeeper set</h4>
+            <p class="product-price">KSH 14,000</p>
+            <button type="button" class="add-to-cart-btn" data-id="106" data-name="Alfa hockey goalkeeper set" data-price="14000">Add to Cart</button>
+            </div>
+        </div> 
+        <div class="product-clothes ad-prodcard-container" data-ad-prodcard-hover="true">
+            <img src="Hockey kits short design.jpeg" alt="">
+            <div class="product-info">
+            <h4>Hockey-Kit-Shorts Design</h4>
+            <p class="product-price">KSH 9,000</p>
+            <button type="button" class="add-to-cart-btn" data-id="107" data-name="Hockey-Kit-Shorts Design" data-price="9000">Add to Cart</button>
+            </div>
+        </div> 
+        <div class="product-clothes ad-prodcard-container" data-ad-prodcard-hover="true">
+            <img src="Full ice hockey kit.jpeg" alt="">
+            <div class="product-info">
+            <h4>Full Ice Hockey Kit with Sick mockup</h4>
+            <p class="product-price">KSH 12,000</p>
+            <button type="button" class="add-to-cart-btn" data-id="108" data-name="Full ice Hockey Kit with Sick mockup" data-price="12000" >Add to Cart</button>
+            </div>
+        </div> 
+        <div class="product-clothes ad-prodcard-container" data-ad-prodcard-hover="true">
+            <img src="Premier league style.jpeg" alt="">
+            <div class="product-info">
+            <h4>Premier League Style Jersey</h4>
+            <p class="product-price">KSH 800</p>
+            <button type="button" class="add-to-cart-btn" data-id="109" data-name="Premier League Style Jersey" data-price="800">Add to Cart</button>
+            </div>
+        </div> 
+
+        <div class="product-clothes ad-prodcard-container" data-ad-prodcard-hover="true">
+            <img src="Arsenal track suit.jpeg" alt="">
+            <div class="product-info">
+            <h4>Arsenal Tracksuit</h4>
+            <p class="product-price">KSH 4,000</p>
+            <button type="button" class="add-to-cart-btn" data-id="110" data-name="Arsenal Tracksuit" data-price="4000">Add to Cart</button>
+            </div>
+        </div> 
+        <div class="product-clothes ad-prodcard-container" data-ad-prodcard-hover="true">
+            <img src="Chelsea zip hooded tracksuit.jpg" alt="">
+            <div class="product-info">
+            <h4>Chelsea zipped Hoodie Tracksuit</h4>
+            <p class="product-price">KSH 4,300</p>
+            <button type="button" class="add-to-cart-btn" data-id="111" data-name="Chelsea zipped Hoodie Tracksuit" data-price="4300">Add to Cart</button>
+            </div>
+        </div> 
+          <div class="product-clothes ad-prodcard-container" data-ad-prodcard-hover="true">
+            <img src="Mancity tracksuit.jpeg" alt="">
+            <div class="product-info">
+            <h4>Manchester City Tracksuit Training Fleece & Pants for Kids</h4>
+            <p class="product-price">KSH 4,000</p>
+            <button type="button" class="add-to-cart-btn" data-id="112" data-name="Manchester City Tracksuit Training Fleece & Pants for kids" data-price="4000">Add to Cart</button>
+            </div>
+        </div> 
+        <div class="product-clothes ad-prodcard-container" data-ad-prodcard-hover="true">
+            <img src="LFC strike dri-fit football tracksuit.jpeg" alt="">
+            <div class="product-info">
+            <h4>LFC STRIKE DRI-FIT FOOTBALL TRACKSUIT</h4>
+            <p class="product-price">KSH 4,3000</p>
+            <button type="button" class="add-to-cart-btn" data-id="113" data-name="LFC STRIKE DRI-FIT FOOTBALL TRACKSUIT" data-price="4300">Add to Cart</button>
+            </div>
+        </div> 
+        <div class="product-clothes ad-prodcard-container" data-ad-prodcard-hover="true">
+            <img src="Nike Tech Fleece.jpg" alt="">
+            <div class="product-info">
+            <h4>NIKE WHITE TRACKSUIT</h4>
+            <p class="product-price">KSH 7,500</p>
+            <button type="button" class="add-to-cart-btn" data-id="114" data-name="NIKE WHITE TRACKSUIT" data-price="7500">Add to Cart</button>
+            </div>
+        </div> 
+        <section id="c" style="margin: 20px;">
+            <h1 class="product-title">Soccer Balls</h1>
+            <hr style="border: 1px solid #ccc; margin-bottom: 20px;">
+
+        <div class="product-balls ad-prodcard-container" data-ad-prodcard-hover="true">
+            <img src="Original Nivia Leather Football size 5.png" alt="">
+            <div class="product-info">
+            <h4>Original Nivia Leather Football size 5</h4>
+            <p class="product-price">KSH 5,9000</p>
+            <button type="button" class="add-to-cart-btn" data-id="115" data-name="Original Nivia Leather Football size 5" data-price="5900">Add to Cart</button>
+            </div>
+        </div> 
+        <div class="product-balls ad-prodcard-container" data-ad-prodcard-hover="true">
+            <img src="Mikasa Original Football Size 5.png" alt="">
+            <div class="product-info">
+            <h4>Mikasa Original Football size 5</h4>
+            <p class="product-price">KSH 3,500</p>
+            <button type="button" class="add-to-cart-btn" data-id="116" data-name="Mikasa Original Football size 5" data-price="3500">Add to Cart</button>
+            </div>
+        </div> 
+        <div class="product-balls ad-prodcard-container" data-ad-prodcard-hover="true">
+            <img src="Original Trinda World cup 2026 soccer.png" alt="">
+            <div class="product-info">
+            <h4>Original Trionda World Cup 2026 Soccer</h4>
+            <p class="product-price">KSH 4,670</p>
+            <button type="button" class="add-to-cart-btn" data-id="117" data-name="Original Trionda World Cup 2026 Soccer" data-price="4670">Add to Cart</button>
+            </div>
+        </div> 
+        <div class="product-balls ad-prodcard-container" data-ad-prodcard-hover="true">
+            <img src="Blue Star size 5.avif" alt="">
+            <div class="product-info">
+            <h4>Blue Size 5 Originall</h4>
+            <p class="product-price">KSH 1,729</p>
+            <button type="button" class="add-to-cart-btn" data-id="118" data-name="Blue Size 5 Originall" data-price="1729">Add to Cart</button>
+            </div>
+        </div> 
+        <div class="product-balls ad-prodcard-container" data-ad-prodcard-hover="true">
+            <img src="Badium.jpeg" alt="">
+            <div class="product-info">
+            <h4>Badium Baby & Kids Toys size 1</h4>
+            <p class="product-price">KSH 1,000</p>
+            <button type="button" class="add-to-cart-btn" data-id="119" data-name="Badium Baby & Kids Toys size 1" data-price="1000">Add to Cart</button>
+            </div>
+        </div> 
+        <div class="product-balls ad-prodcard-container" data-ad-prodcard-hover="true">
+            <img src="EPL TUBELESS FOOTBALL.avif" alt="">
+            <div class="product-info">
+            <h4>EPL Tubeless Football</h4>
+            <p class="product-price">KSH 3,200</p>
+            <button type="button" class="add-to-cart-btn" data-id="120" data-name="EPL Tubeless Football" data-price="3200">Add to Cart</button>
+            </div>
+        </div> 
+        <section id="d" style="margin: 10px;">
+            <h1 class="product-title">Basketball Balls</h1>
+            <hr style="border: 1px solid #ccc; margin-bottom: 5px;">
+
+            <div class="product-balls ad-prodcard-container" data-ad-prodcard-hover="true">
+                <img src="Rubber basketball size 7.avif" alt="">
+                <div class="product-info">
+                <h4>Rubber Basketball size 7 outdoor</h4>
+                <p class="product-price">KSH 420</p>
+                <button type="button" class="add-to-cart-btn" data-id="120" data-name="Rubber Basketball size 7 outdoor" data-price="420">Add to Cart</button>
+                </div>
+            </div> 
+
+            <div class="product-balls ad-prodcard-container" data-ad-prodcard-hover="true">
+                <img src="Spalding NBA series.jpeg" alt="">
+                <div class="product-info">
+                <h4>Spalding NBA Series authentic Basketball</h4>
+                <p class="product-price">KSH 4,000</p>
+                <button type="button" class="add-to-cart-btn" data-id="121" data-name="Spalding NBA Series authentic Basketball" data-price="4000">Add to Cart</button>
+                </div>
+            </div> 
+
+            <div class="product-balls ad-prodcard-container" data-ad-prodcard-hover="true">
+                <img src="UBA indoor basketball.avif" alt="">
+                <div class="product-info">
+                <h4>UBA indoor Basketball</h4>
+                <p class="product-price">KSH 2,300</p>
+                <button type="button" class="add-to-cart-btn" data-id="122" data-name="UBA indoor Basketball" data-price="2300">Add to Cart</button>
+                </div>
+            </div> 
+
+            <div class="product-balls ad-prodcard-container" data-ad-prodcard-hover="true">
+                <img src="Molten GL7.jpeg" alt="">
+                <div class="product-info">
+                <h4>Official Molten GL7 size 7 </h4>
+                <p class="product-price">KSH 6,700</p>
+                <button type="button" class="add-to-cart-btn" data-id="123" data-name="Official Molten GL7 size 7" data-price="6700">Add to Cart</button>
+                </div>
+            </div> 
+
+        </section>
+     
+        
+<li><a href="./auth.html">Sign In / Register</a></li>
+
+<li><a href="./privacy.html" target="_blank">Privacy Policy</a></li>
+
+
+<li><a href="./terms.html" target="_blank">Terms and Conditions</a></li>
+
+
+
+
+    </div>
+
+    <!-- Payment modal moved to cart structure (handled by pro-athlete-cart.js) -->
+    <div class="checkout-bg" id="proarenaCheckoutOverlay" style="display:none;"></div>
+    <div class="checkout-box" id="proarenaCheckoutModal" style="display:none;">
+  <div class="checkout-header">
+    <h3>ProArena Checkout</h3>
+    <button class="close-btn" id="proarenaCloseCheckoutBtn">✕</button>
+  </div>
+  
+  <div class="checkout-body">
+    <div class="total-box">
+      <strong>Your Total:</strong>
+      <span id="checkoutTotalAmountDisplay">KES 0.00</span>
+    </div>
+
+    <!-- Choose Payment Option Buttons -->
+    <div class="pay-options">
+      <button type="button" class="tab-btn active-tab" id="tabBtnPochi">M-Pesa Pochi</button>
+      <button type="button" class="tab-btn" id="tabBtnCard">Bank Card</button>
+    </div>
+
+    <!-- M-Pesa Part -->
+    <div class="pay-panel" id="payContentPochi">
+      <div class="mpesa-steps">
+        <p><strong>How to Pay:</strong></p>
+        <ol>
+          <li>Dial <strong>*334#</strong></li>
+          <li>Choose <strong>Pochi la Biashara</strong></li>
+          <li>Send money to: <strong>0799137709</strong></li>
+        </ol>
+      </div>
+      
+      <!-- Receipt Part -->
+      <div class="upload-section">
+        <label>Upload Payment Receipt / Screenshot:</label>
+        <input type="file" id="pochiReceiptFileField" accept="image/*">
+      </div>
+    </div>
+
+    <!-- Bank Card Part -->
+    <div class="pay-panel" id="payContentCard" style="display: none;">
+      <div class="card-form">
+        <label>Cardholder Name</label>
+        <input type="text" placeholder="John Doe">
+        
+        <label>Card Number</label>
+        <input type="text" placeholder="4000 1234 5678 9010">
+        
+        <div class="card-row">
+          <div>
+            <label>Expiry Date</label>
+            <input type="text" placeholder="MM/YY">
+          </div>
+          <div>
+            <label>CVV</label>
+            <input type="password" placeholder="123">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="checkout-footer">
+    <button type="button" id="proarenaCompleteOrderBtn">Submit Order</button>
+  </div>
+</div>
+
+<!--newsletter for signing to recieve some offers-->
+<div class="footer-newsletter">
+  <h2>Sign up to receive our newsletter, special offers, new arrivals & much more</h2>
+  
+  <div class="signup-box">
+      <input type="email" placeholder="Enter your email address">
+      <button type="button">JOIN</button>
+  </div>
+</div>
+
+<!-- ======================================================== -->
+<!-- 2. INFORMATION COLUMNS MATRIX                            -->
+<!-- ======================================================== -->
+<div class="footer-links-container">
+    
+  <!-- COLUMN A: NAVIGATION LINKS -->
+  <div class="footer-column">
+      <h3>Quick Links</h3>
+      
+      <ul>
+        <li><a href="terms.html">Terms and Conditions</a></li>
+        
+        <!-- CHANGE HERE: Target file destination for your new privacy policy node -->
+        <li><a href="privacy.html" target="_blank">Privacy Policy</a></li>
+        
+        <!-- CHANGE HERE: File connection pointing back to your profile gate page -->
+        <li><a href="auth.html">Sign In / Register</a></li>
+    </ul>
+</div>
+
+ <!-- COLUMN C: SUPPORT CONTACTS & PROFILE TAGS -->
+ <div class="footer-column">
+  <h3>Contact & Social Media</h3>
+  
+  <!-- CHANGE HERE: Primary telephone line label assignment -->
+  <p class="contact-phone">Phone: 0799137709</p>
+
+      <div class="social-icons">
+      <a href="https://facebook.com/" target="_blank" class="social-btn">Facebook</a>
+      
+<a href="https://instagram.com/" target="_blank" class="social-btn">Instagram</a>
+
+      <a href="https://wa.me/0799137709" target="_blank" class="social-btn">WhatsApp</a>
+        </div>
+
+
+
+    </div>
+
+</div>
+
+
+<!-- ======================================================== -->
+<!-- 3. BRAND COPYRIGHT STATEMENT                             -->
+<!-- ======================================================== -->
+<div class="footer-bottom">
+    <p>&copy; 2026 Elite Sports Store. All Rights Reserved.</p>
+</div>
+
+
+<!-- ======================================================== -->
+<!-- 4. FLOATING WHATSAPP ACTION CHAT LINKS                   -->
+<!-- ======================================================== -->
+<!-- CHANGE HERE: Keep the 254 international country prefix tag block followed directly by your telephone number line -->
+<a href="https://wa.me" class="whatsapp-floating-button" target="_blank">
+    Need help?
+</a>
+   
+
+    <script src="pro-athlete-cart.js"></script>
+
+    <!-- ================================================================= -->
+    <!-- CART DRAWER (required by pro-athlete-cart.js)                        -->
+    <!-- ================================================================= -->
+    <div id="cartOverlay" style="display:none; position:fixed; inset:0; background:rgba(0,0,0,0.45); z-index:9999;"></div>
+    <div id="cartDrawer" style="position:fixed; top:0; right:-400px; width:400px; height:100%; background:#fff; z-index:10000; transition:right .25s ease; padding:18px; box-sizing:border-box;">
+
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:12px; padding:8px 4px;">
+        <div style="display:flex; align-items:center; gap:10px;">
+          <div style="width:42px; height:42px; border-radius:12px; background:#0b57d0; display:flex; align-items:center; justify-content:center; color:#fff; font-size:20px;">
+            🛒
+          </div>
+          <div>
+            <h3 style="margin:0; font-size:16px; letter-spacing:0.2px;">Cart</h3>
+            <div style="margin-top:2px; font-size:12px; color:#666;" id="cartSubtitle">Ready to checkout</div>
+          </div>
+        </div>
+        <button id="closeCartBtn" onclick="closeCart()" style="background:transparent; border:0; font-size:20px; cursor:pointer; color:#111;">✕</button>
+      </div>
+      <div id="cartDrawerItems" style="margin-top:15px; padding-top:10px;"></div>
+      <div style="border-top:1px solid #eee; margin-top:15px; padding-top:15px; display:flex; justify-content:space-between; align-items:center;">
+        <strong>Subtotal</strong>
+        <span id="cartSubtotal">KES 0.00</span>
+      </div>
+      <div style="margin-top:15px;">
+        <button type="button" onclick="triggerCheckout()" style="width:100%; background:#0b57d0; color:#fff; border:0; padding:12px; border-radius:8px; cursor:pointer; font-weight:bold;">Checkout</button>
+      </div>
+    </div>
+
+    <!-- ================================================================= -->
+    <!-- CHECKOUT / PAYMENT MODAL (required by pro-athlete-cart.js)         -->
+    <!-- ================================================================= -->
+    <div id="paymentModal" style="display:none; position:fixed; inset:0; background:rgba(0,0,0,0.5); z-index:10001; align-items:center; justify-content:center;">
+      <div style="background:#fff; width:min(560px, 92vw); border-radius:14px; padding:18px; box-sizing:border-box;">
+        <div style="display:flex; justify-content:space-between; align-items:center;">
+          <h3 style="margin:0;">Payment</h3>
+          <button onclick="closePaymentModal()" style="background:transparent; border:0; font-size:20px; cursor:pointer;">✕</button>
+        </div>
+
+        <div style="margin-top:12px; display:flex; justify-content:space-between; align-items:center;">
+          <span style="font-weight:bold;">Total</span>
+          <span id="modalTotal">KES 0.00</span>
+        </div>
+
+        <div style="display:flex; gap:10px; margin-top:14px;">
+          <button id="tabMpesa" type="button" style="flex:1; padding:10px; border-radius:10px; border:0; cursor:pointer; background:blue; color:#fff; font-weight:bold;" onclick="switchPaymentTab('mpesa')">M-Pesa</button>
+          <button id="tabBank" type="button" style="flex:1; padding:10px; border-radius:10px; border:0; cursor:pointer; background:whitesmoke; color:#000; font-weight:bold;" onclick="switchPaymentTab('bank')">Bank</button>
+        </div>
+
+        <div id="mpesaPaymentSection" style="margin-top:14px;">
+          <div style="font-size:14px; color:#333;">Paste your full M-Pesa receipt message below:</div>
+          <textarea id="mpesaMessageInput" placeholder="e.g. Receipt #... KES ..." style="width:100%; height:120px; margin-top:8px;"></textarea>
+        </div>
+
+        <div id="bankPaymentSection" style="margin-top:14px; display:none;">
+          <div class="bank-online-instructions" style="font-size:14px; color:#333; line-height:1.4;">
+
+            <p style="margin:0 0 10px 0;"><strong>Bank Online Payment (Transfer)</strong></p>
+            <ol style="margin:0 0 12px 18px; padding:0;">
+              <li>Make a bank transfer to the details below.</li>
+              <li>Use the <strong>Payment Reference</strong> you enter here.</li>
+              <li>Upload your transfer receipt/screenshot.</li>
+            </ol>
+          </div>
+
+          <div class="bank-details" style="margin-top:10px; background:#f7f7f7; padding:12px; border-radius:10px;">
+            <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; margin-bottom:8px;">
+              <strong style="color:#111;">Transfer Summary</strong>
+              <span style="font-size:12px; color:#666;">Total: <span id="bankTotalAmountDisplay">KES 0.00</span></span>
+            </div>
+
+            <p style="margin:0 0 8px 0;"><strong>Bank Account Details</strong></p>
+            <p style="margin:0 0 10px 0; font-size:12px; color:#666;">After you transfer, enter the reference exactly as shown by your bank.</p>
+            <label style="display:block; font-weight:bold; margin-top:8px;">Bank Account Name</label>
+            <input id="bankAccountNameInput" type="text" value="Elite Sports Store" style="width:100%; padding:10px; margin-top:6px; border:1px solid #ccc; border-radius:8px;" />
+
+            <label style="display:block; font-weight:bold; margin-top:10px;">Bank Account Number</label>
+            <input id="bankAccountNumberInput" type="text" value="0799137709" style="width:100%; padding:10px; margin-top:6px; border:1px solid #ccc; border-radius:8px;" />
+
+            <label style="display:block; font-weight:bold; margin-top:10px;">Payment Reference (enter what your bank will show)</label>
+            <input id="bankReferenceInput" type="text" placeholder="e.g. REF-AB123" style="width:100%; padding:10px; margin-top:6px; border:1px solid #ccc; border-radius:8px;" />
+
+            <label style="display:block; font-weight:bold; margin-top:10px;">Amount (you are paying)</label>
+            <input id="bankAmountInput" type="text" placeholder="Auto total after checkout" style="width:100%; padding:10px; margin-top:6px; border:1px solid #ccc; border-radius:8px;" />
+          </div>
+
+          <label style="display:block; font-weight:bold; margin-top:12px;">Upload bank receipt (screenshot/document)</label>
+          <input id="bankReceiptInput" type="file" accept="image/*" style="margin-top:8px; width:100%;" />
+        </div>
+
+
+        <div style="margin-top:14px;">
+          <button type="button" onclick="verifyPaymentSubmission()" style="width:100%; background:#28a745; color:#fff; border:0; padding:12px; border-radius:10px; cursor:pointer; font-weight:bold;">Submit & Verify on WhatsApp</button>
+        </div>
+      </div>
+    </div>
+
+ 
+
+     <!-- ... Your existing HTML content stays up here ... -->
+
+    <!-- COMPLETE CART CONTROLLER AND SLIDER SYSTEM -->
+    <script>
+      // Header marquee + Product search filter.
+      // Cart logic must stay inside pro-athlete-cart.js to avoid conflicts.
+
+      function normalizeSearchText(s) {
+        return (s || '').toString().toLowerCase().replace(/\s+/g,' ').trim();
+      }
+
+      function scrollToElement(el) {
+
+        if (!el) return;
+        try {
+          el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        } catch (e) {
+          el.scrollIntoView();
+        }
+      }
+
+      document.addEventListener('click', function (event) {
+        var card = event.target.closest('.product-card, .product-clothes, .product-balls');
+        if (!card) return;
+
+        var h4 = card.querySelector('h4');
+        var name = h4 ? (h4.innerText || '').trim() : (card.getAttribute('data-name') || '').trim();
+        if (!name) {
+          var btn = card.querySelector('[data-name]');
+          name = btn ? (btn.getAttribute('data-name') || '').trim() : '';
+        }
+
+        if (name) {
+          var label = document.getElementById('selectedProductName');
+          if (label) label.textContent = name;
+        }
+
+
+        scrollToElement(card);
+      });
+
+
+
+
+      function applyProductSearchFilter() {
+        var input = document.getElementById('proSearchInput');
+        if (!input) return;
+        var q = normalizeSearchText(input.value);
+
+        // Only hide/show actual product blocks (not sections like <section> / <div> wrappers).
+        var cards = document.querySelectorAll('.product-card, .product-clothes, .product-balls');
+        cards.forEach(function(card){
+          // show all when empty
+          if (!q) {
+            card.style.display = '';
+            return;
+          }
+
+          // Match primarily against product name (h4) and secondarily the full card text.
+          var nameEl = card.querySelector('h4');
+          var nameText = normalizeSearchText(nameEl ? nameEl.innerText : '');
+          var fullText = normalizeSearchText(card.innerText);
+
+          var match = nameText.indexOf(q) !== -1 || fullText.indexOf(q) !== -1;
+          card.style.display = match ? '' : 'none';
+        });
+      }
+
+      document.addEventListener('DOMContentLoaded', function(){
+        var input = document.getElementById('proSearchInput');
+        if (input) {
+          input.addEventListener('input', applyProductSearchFilter);
+        }
+      });
+
+      // Keep bank transfer amount field and summary in sync with checkout total.
+      window.addEventListener("load", function() {
+          var bankTotalEl = document.getElementById('bankTotalAmountDisplay');
+          var bankAmountInputEl = document.getElementById('bankAmountInput');
+          var checkoutTotalEl = document.getElementById('modalTotal');
+          if (checkoutTotalEl && bankTotalEl && bankAmountInputEl) {
+              var totalText = checkoutTotalEl.innerText || '';
+              // If it's empty/0.00 on load, don't overwrite user entries.
+              if (!totalText || totalText.indexOf('0.00') !== -1) return;
+              // modalTotal is updated when user presses Checkout.
+              if (bankTotalEl && totalText) bankTotalEl.innerText = totalText;
+              if (bankAmountInputEl && totalText) bankAmountInputEl.value = totalText.replace('KES','').trim();
+          }
+      });
+
+      // TRENDING GEAR horizontal marquee builder (real product thumbnails)
+      document.addEventListener("DOMContentLoaded", function() {
+          var headerTrack = document.getElementById("headerAutoAdvertiserTrack");
+          if (!headerTrack) return;
+
+          var pageStoreImages = document.querySelectorAll("img");
+          var capturedItemCount = 0;
+
+          headerTrack.innerHTML = "";
+
+          pageStoreImages.forEach(function(currentImg) {
+              if (!currentImg || !currentImg.src) return;
+              // Only grab main catalog products, ignore images already in the header
+              if (currentImg.closest('.header-advertiser-bar')) return;
+
+              // Create a wrapper container for each small icon
+              var itemWrapper = document.createElement("div");
+              itemWrapper.style.cssText = "background: white; padding: 4px; border-radius: 4px; height: 40px; display: inline-flex; align-items: center; justify-content: center; flex: 0 0 auto; box-shadow: 0 1px 3px rgba(0,0,0,0.1);";
+
+              var clonedHeaderImg = document.createElement("img");
+              clonedHeaderImg.src = currentImg.currentSrc || currentImg.src;
+              clonedHeaderImg.alt = "Header Deal";
+              clonedHeaderImg.style.cssText = "height: 100%; max-width: 100%; object-fit: contain;";
+
+              // Wrap thumbnail in anchor so user can jump to the EXACT product card.
+              // If the original product container has no id, generate a unique one based on its name.
+              var productBlock = currentImg.closest('.product-card, .product-clothes, .product-balls');
+              var productName = '';
+              if (productBlock) {
+                var h4El = productBlock.querySelector('h4');
+                productName = h4El ? (h4El.innerText || '').trim() : '';
+              }
+
+              var targetId;
+              if (productBlock) {
+                targetId = productBlock.id;
+                if (!targetId) {
+                  // generate safe id from productName
+                  var safe = (productName || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+                  targetId = 'product-' + (safe || ('auto-' + capturedItemCount));
+                  // ensure uniqueness across page
+                  if (document.getElementById(targetId)) {
+                    targetId = targetId + '-' + capturedItemCount;
+                  }
+                  productBlock.id = targetId;
+                }
+              } else {
+                targetId = 'catalog-section';
+              }
+
+              var link = document.createElement('a');
+              link.href = '#' + targetId;
+              link.style.display = 'inline-flex';
+              link.style.alignItems = 'center';
+              link.style.justifyContent = 'center';
+              link.style.textDecoration = 'none';
+
+              link.appendChild(clonedHeaderImg);
+              itemWrapper.appendChild(link);
+              headerTrack.appendChild(itemWrapper);
+              capturedItemCount++;
+          });
+
+          if (capturedItemCount > 0) {
+              // Keeps the track styled horizontally so it never wraps down the page
+              headerTrack.style.cssText = "display: flex; gap: 15px; align-items: center; width: max-content; flex-wrap: nowrap;";
+
+              var doubleTrackContent = headerTrack.innerHTML;
+              headerTrack.innerHTML = doubleTrackContent + doubleTrackContent;
+          }
+      });
+    </script>
+
+    <!-- ================================================================= -->
+    <!-- PRO TOUCH-TO-HOVER (mobile) - isolated, unique, no CSS resets      -->
+    <!-- ================================================================= -->
+    <style>
+      /* Unique class to avoid conflicts */
+      .ad-prodcard-container__is-hovered{
+        transform: translateY(-2px);
+        /* vibrant smooth blue glow OUTSIDE the card */
+        box-shadow:
+          0 0 0 2px rgba(0,140,255,0.18),
+          0 10px 28px rgba(0,120,255,0.35),
+          0 0 24px rgba(0,120,255,0.45),
+          0 0 48px rgba(0,120,255,0.25);
+        filter: saturate(1.2);
+        transition: transform .15s ease, box-shadow .15s ease, filter .15s ease;
+      }
+
+      /* --- Responsive title + hover color change (NO global impact) --- */
+      .ad-prodcard-container[data-ad-prodcard-hover="true"] h4,
+      .ad-prodcard-container[data-ad-prodcard-hover="true"] h4 *{
+        /* Ensure text never overflows on small screens */
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: normal;
+
+        /* Smooth responsive sizing */
+        font-size: clamp(12px, 2.2vw, 18px);
+        line-height: 1.25;
+
+        /* Color transitions */
+        color: inherit;
+        transition: color .18s ease, text-shadow .18s ease, transform .18s ease;
+      }
+
+      /* Desktop hover */
+      @media (hover:hover) and (pointer:fine) {
+        .ad-prodcard-container[data-ad-prodcard-hover="true"]:hover h4 {
+          color: #39a6ff !important;
+          text-shadow: 0 0 10px rgba(57,166,255,0.45);
+        }
+      }
+
+      /* Mobile/tablet touch (JS toggles this class) */
+      .ad-prodcard-container[data-ad-prodcard-hover="true"].ad-prodcard-container__is-hovered h4 {
+        color: #39a6ff !important;
+        text-shadow: 0 0 10px rgba(57,166,255,0.45);
+      }
+
+
+    </style>
+
+    <script>
+      (function () {
+        // =============================================================
+        // Live Reviews widget (always available; no sign-in prompt)
+        // =============================================================
+
+        var WIDGET_PANEL_OPEN_CLASS = 'store-widget-rev-open';
+
+
+        var FLOAT_BTN = document.getElementById('mvReviewFloatingTrigger');
+        var FLOAT_PANEL = document.getElementById('mvReviewFloatingPanel');
+        var FLOAT_CLOSE = document.getElementById('mvReviewFloatingClose');
+        var FLOAT_BODY = document.getElementById('mvReviewFloatingBody');
+
+        function safeSetDisplay(el, show) {
+          if (!el) return;
+          el.style.display = show ? 'block' : 'none';
+        }
+
+        function getLoginState() {
+          try {
+            return window.localStorage.getItem(STORE_WIDGET_KEY) === '1';
+          } catch (e) {
+            return false;
+          }
+        }
+
+        function setLoginState(isLoggedIn) {
+          try {
+            window.localStorage.setItem(STORE_WIDGET_KEY, isLoggedIn ? '1' : '0');
+          } catch (e) {}
+        }
+
+        function wireOpenClose() {
+          if (FLOAT_BTN) {
+            FLOAT_BTN.addEventListener('click', function () {
+              var isOpen = FLOAT_PANEL && FLOAT_PANEL.classList.contains(WIDGET_PANEL_OPEN_CLASS);
+              if (!FLOAT_PANEL) return;
+              if (isOpen) {
+                FLOAT_PANEL.classList.remove(WIDGET_PANEL_OPEN_CLASS);
+                FLOAT_PANEL.setAttribute('aria-hidden', 'true');
+                FLOAT_PANEL.style.display = 'none';
+              } else {
+                FLOAT_PANEL.classList.add(WIDGET_PANEL_OPEN_CLASS);
+                FLOAT_PANEL.setAttribute('aria-hidden', 'false');
+                FLOAT_PANEL.style.display = 'block';
+              }
+              // lazy render
+              renderWidgetBody();
+            });
+          }
+
+          if (FLOAT_CLOSE) {
+            FLOAT_CLOSE.addEventListener('click', function () {
+              if (!FLOAT_PANEL) return;
+              FLOAT_PANEL.classList.remove(WIDGET_PANEL_OPEN_CLASS);
+              FLOAT_PANEL.setAttribute('aria-hidden', 'true');
+              FLOAT_PANEL.style.display = 'none';
+            });
+          }
+        }
+
+        // Copy existing MV review markup into the floating body
+        function renderWidgetBody() {
+          if (!FLOAT_BODY) return;
+          if (FLOAT_BODY.getAttribute('data-rendered') === '1') return;
+
+          // Build a minimal review submission + feed (no sign-in layer)
+          FLOAT_BODY.innerHTML = ''+
+            '<div class="mv-review-floating-card" style="padding:0;">'+
+            '  <div style="padding:12px 0 10px 0;">'+
+            '    <div style="font-weight:900;color:#0b1220;margin-bottom:6px;">Post Review</div>'+
+            '    <textarea id="mvReviewInput" class="mv-review-input" placeholder="Write a comment..." style="width:100%;height:90px;padding:10px 12px;border-radius:12px;border:1px solid rgba(0,0,0,0.10);box-sizing:border-box;resize:vertical;"></textarea>'+
+            '    <button type="button" id="mvPostReviewBtn" style="margin-top:10px;width:100%;background:#0b57d0;color:#fff;border:0;padding:10px 14px;border-radius:12px;cursor:pointer;font-weight:900;">Post Review</button>'+
+            '  </div>'+
+            '  <div style="border-top:1px solid rgba(0,0,0,0.06);margin-top:10px;padding-top:12px;">'+
+            '    <div style="font-weight:900;color:#0b1220;margin-bottom:8px;">Live Reviews</div>'+
+            '    <div id="mvReviewFeed" style="max-height:250px;overflow:auto;display:flex;flex-direction:column;gap:10px;"></div>'+
+            '  </div>'+
+            '</div>';
+
+          FLOAT_BODY.setAttribute('data-rendered', '1');
+          wireFeed();
+        }
+
+        // Build feed + interactions (scoped)
+        function wireFeed(){
+          var input = document.getElementById('mvReviewInput');
+          var postBtn = document.getElementById('mvPostReviewBtn');
+          var feed = document.getElementById('mvReviewFeed');
+          if(!feed) return;
+
+          // state per widget open
+          if(!wireFeed._state){
+            wireFeed._state = {
+              reviews: [
+                { name:'Musa', comment:'Great quality gear. Fast delivery too!', likes:12, dislikes:1, replies: [] },
+                { name:'Denzel', comment:'Prices are fair and the shoes feel premium.', likes:7, dislikes:0, replies: [] },
+                { name:'Kariuki', comment:'Nice tracksuits—comfortable and durable.', likes:5, dislikes:2, replies: [] }
+              ]
+            };
+          }
+          var state = wireFeed._state;
+
+          function escapeHtml(str){
+            return String(str)
+              .replace(/&/g,'&amp;')
+              .replace(/</g,'<')
+              .replace(/>/g,'>')
+              .replace(/"/g,'"')
+              .replace(/'/g,'&#039;');
+          }
+
+          function render(){
+            feed.innerHTML='';
+            state.reviews.forEach(function(r, idx){
+              var card = document.createElement('div');
+              card.className='mv-review-card';
+              card.style.background='white';
+              card.style.border='1px solid rgba(0,0,0,0.06)';
+              card.style.borderRadius='14px';
+              card.style.padding='12px 12px';
+
+              card.innerHTML = ''+
+                '<div style="display:flex;gap:10px;align-items:flex-start;">'+
+                '  <div style="width:36px;height:36px;border-radius:12px;background:rgba(0,140,255,0.12);color:#0070ff;display:grid;place-items:center;font-weight:900;">👤</div>'+
+                '  <div style="flex:1;min-width:0;">'+
+                '    <div style="font-weight:900;color:#0b1220;font-size:14px;">'+escapeHtml(r.name)+'</div>'+
+                '    <div style="margin-top:6px;color:rgba(11,18,32,0.82);font-size:13px;line-height:1.45;">'+escapeHtml(r.comment)+'</div>'+
+                '    <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin-top:10px;">'+
+                '      <button type="button" class="mv-like" data-idx="'+idx+'" aria-pressed="false" style="display:flex;align-items:center;gap:8px;background:transparent;border:0;padding:0;cursor:pointer;">'+
+                '        <span class="mv-like-icon" aria-hidden="true" style="font-size:16px;line-height:1;">👍</span>'+
+                '        <span class="mv-like-count" style="font-weight:900;color:rgba(11,18,32,0.7);">'+r.likes+'</span>'+
+                '      </button>'+
+                '      <button type="button" class="mv-dislike" data-idx="'+idx+'" aria-pressed="false" style="display:flex;align-items:center;gap:8px;background:transparent;border:0;padding:0;cursor:pointer;">'+
+                '        <span class="mv-dislike-icon" aria-hidden="true" style="font-size:16px;line-height:1;">👎</span>'+
+                '        <span class="mv-dislike-count" style="font-weight:900;color:rgba(11,18,32,0.7);">'+r.dislikes+'</span>'+
+                '      </button>'+
+                '      <button type="button" class="mv-reply" data-idx="'+idx+'" style="background:rgba(0,0,0,0.04);border:1px solid rgba(0,0,0,0.08);border-radius:999px;padding:6px 12px;cursor:pointer;font-weight:800;color:#111;">Reply</button>'+
+                '      <button type="button" class="mv-report" data-idx="'+idx+'" style="background:rgba(0,0,0,0.04);border:1px solid rgba(0,0,0,0.08);border-radius:999px;padding:6px 12px;cursor:pointer;font-weight:800;color:#111;">Report</button>'+
+                '    </div>'+
+
+                '    <div class="mv-replies" style="margin-top:10px;display:none;">'+
+                '      <input class="mv-reply-input" type="text" placeholder="Write a reply..." style="width:100%;padding:10px 12px;border-radius:12px;border:1px solid rgba(0,0,0,0.10);box-sizing:border-box;" />'+
+                '      <button type="button" class="mv-reply-submit" data-idx="'+idx+'" style="margin-top:8px;background:#111827;color:#fff;border:0;padding:9px 12px;border-radius:12px;cursor:pointer;font-weight:800;">Send</button>'+
+                '    </div>'+
+                '  </div>'+
+                '</div>';
+
+              var likeBtn = card.querySelector('.mv-like');
+              var dislikeBtn = card.querySelector('.mv-dislike');
+              var replyBtn = card.querySelector('.mv-reply');
+              var reportBtn = card.querySelector('.mv-report');
+              var replySection = card.querySelector('.mv-replies');
+              var replySubmit = card.querySelector('.mv-reply-submit');
+              var replyInput = card.querySelector('.mv-reply-input');
+
+              likeBtn.addEventListener('click', function(){
+                state.reviews[idx].likes += 1;
+                render();
+              });
+              dislikeBtn.addEventListener('click', function(){
+                state.reviews[idx].dislikes += 1;
+                render();
+              });
+              replyBtn.addEventListener('click', function(){
+                replySection.style.display = (replySection.style.display === 'none' || !replySection.style.display) ? 'block' : 'none';
+              });
+              reportBtn.addEventListener('click', function(){
+                alert('Reported. Thank you for your feedback.');
+              });
+              replySubmit.addEventListener('click', function(){
+                alert('Reply sent!');
+                if(replyInput) replyInput.value='';
+                replySection.style.display='none';
+              });
+
+              feed.appendChild(card);
+            });
+          }
+
+          render();
+
+          if(postBtn && input){
+            postBtn.onclick = function(){
+              var txt = (input.value||'').trim();
+              if(!txt){
+                input.focus();
+                return;
+              }
+              state.reviews.unshift({ name:'You', comment: txt, likes:0, dislikes:0, replies:[] });
+              input.value='';
+              render();
+            };
+          }
+        }
+
+        // Initialize open/close + render
+        wireOpenClose();
+
+        // Start: panel hidden; next open will render.
+        if (FLOAT_PANEL) {
+          FLOAT_PANEL.style.display = 'none';
+          FLOAT_PANEL.setAttribute('aria-hidden', 'true');
+        }
+
+        // =============================================================
+        // Existing logic below (touch hover) remains intact
+        // =============================================================
+
+        function onReady(fn) {
+          if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fn);
+          else fn();
+        }
+
+        onReady(function () {
+           var ACTIVE_CLASS = 'ad-prodcard-container__is-hovered';
+
+          var ACTIVE_CLASS = 'ad-prodcard-container__is-hovered';
+          var TARGET_SELECTOR = '[data-ad-prodcard-hover="true"], .ad-prodcard-container';
+
+          function getTarget(el) {
+            if (!el || !el.closest) return null;
+            return el.closest(TARGET_SELECTOR);
+          }
+
+          function setHover(el, on) {
+            if (!el) return;
+            el.classList.toggle(ACTIVE_CLASS, !!on);
+          }
+
+          // Desktop/tablet/PC: CSS hover handles it (no JS needed).
+          // Mobile: replicate the exact effect using touchstart/touchend.
+          document.addEventListener(
+            'touchstart',
+            function (e) {
+              var t = getTarget(e.target);
+              if (!t) return;
+              setHover(t, true);
+            },
+            { passive: true }
+          );
+
+          function clear(e) {
+            var t = getTarget(e.target);
+            if (!t) return;
+            setHover(t, false);
+          }
+
+          document.addEventListener('touchend', clear, { passive: true });
+          document.addEventListener('touchcancel', clear, { passive: true });
+
+          // If user scrolls mid-touch, clear quickly to avoid sticking.
+          var timer = null;
+          document.addEventListener(
+            'touchmove',
+            function (e) {
+              var t = getTarget(e.target);
+              if (!t) return;
+              if (timer) window.clearTimeout(timer);
+              timer = window.setTimeout(function () {
+                setHover(t, false);
+              }, 120);
+            },
+            { passive: true }
+          );
+        });
+      })();
+    </script>
+
+
+  
+  </body>
+</html>
+
+
